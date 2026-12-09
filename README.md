@@ -4,8 +4,8 @@ The Heaviside step function.
 
 ## Example
 
-``` javascript
-const heaviside = require('heaviside');
+```javascript
+import { heaviside } from 'heaviside';
 
 heaviside(1);
 // => 1
@@ -25,17 +25,17 @@ heaviside(0);
 
 ## Installation
 
-``` bash
+```bash
 $ npm install heaviside
 ```
 
 ## API
 
-``` javascript
-const heaviside = require('heaviside');
+```javascript
+import { heaviside } from 'heaviside';
 ```
 
-### `heaviside(n)`
+### `heaviside(n: number)`
 
 Returns `1` if `n` is a positive _Number_. Returns `0` if `n` is a negative
 _Number_. If `n === 0`, then `1` is returned. If you need to be able to
